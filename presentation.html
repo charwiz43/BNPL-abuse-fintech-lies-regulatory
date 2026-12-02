@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BNPL Abuse &amp; Fintech Regulatory Presentation | Charles W. Kinslow IV</title>
-  <meta name="description" content="Presentation on Buy Now Pay Later abuse, automated dispute loops, and consumer protections under Regulation Z. Download as PDF or PowerPoint.">
+  <title>Out-of-Stock After Checkout &amp; the Denied Loan Re-Run | Charles W. Kinslow IV</title>
+  <meta name="description" content="Slideshow of the evidence packet: a cartoon summary, the Imogene + Willie email thread about an out-of-stock order after checkout, and the Affirm / Celtic Bank denial notice.">
   <link rel="canonical" href="https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/presentation.html">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="BNPL Abuse &amp; Fintech Regulatory Presentation">
-  <meta property="og:description" content="Presentation on Buy Now Pay Later abuse, automated dispute loops, and consumer protections under Regulation Z.">
+  <meta property="og:title" content="Out-of-Stock After Checkout &amp; the Denied Loan Re-Run">
+  <meta property="og:description" content="Evidence slideshow: Imogene + Willie order cancellation, Shop Pay Installments, and the Affirm / Celtic Bank denial.">
   <meta property="og:url" content="https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/presentation.html">
   <meta property="og:image" content="https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/presentation-preview.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="675">
+  <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="Public Regulatory Archive">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BNPL Abuse &amp; Fintech Regulatory Presentation">
-  <meta name="twitter:description" content="Presentation on Buy Now Pay Later abuse, automated dispute loops, and consumer protections under Regulation Z.">
+  <meta name="twitter:title" content="Out-of-Stock After Checkout &amp; the Denied Loan Re-Run">
+  <meta name="twitter:description" content="Evidence slideshow: Imogene + Willie order cancellation, Shop Pay Installments, and the Affirm / Celtic Bank denial.">
   <meta name="twitter:image" content="https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory/presentation-preview.jpg">
 
   <style>
@@ -28,26 +28,180 @@
     p { color: #334155; line-height: 1.6; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 24px; }
     .actions a { display: inline-block; padding: 12px 20px; border-radius: 6px; font-weight: 700; text-decoration: none; background: #1d4ed8; color: #fff; }
-    .actions a.secondary { background: #fff; color: #1d4ed8; border: 1.5px solid #1d4ed8; }
-    object { width: 100%; height: min(70vh, 540px); border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; }
     footer { margin-top: 24px; font-size: 14px; }
+
+    .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+    .carousel { position: relative; background: #0f172a; border-radius: 10px; padding: 12px 12px 0; }
+    .carousel-track {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+      touch-action: manipulation;
+      border-radius: 6px;
+    }
+    .carousel-track::-webkit-scrollbar { display: none; }
+    .carousel-track:focus-visible, .carousel button:focus-visible, .slide a:focus-visible { outline: 3px solid #facc15; outline-offset: 2px; }
+    @media (prefers-reduced-motion: no-preference) { .carousel-track { scroll-behavior: smooth; } }
+
+    .slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; background: #fff; border-radius: 6px; }
+    .slide a { display: flex; justify-content: center; align-items: center; height: min(78vh, 760px); }
+    .slide img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+    .carousel-controls { position: absolute; inset: 12px 12px auto; height: min(78vh, 760px); display: flex; justify-content: space-between; align-items: center; pointer-events: none; z-index: 1; }
+    .carousel-controls button { pointer-events: auto; touch-action: manipulation; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #fff; background: rgba(15, 23, 42, .85); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+    .carousel-controls button:disabled { opacity: .35; cursor: default; }
+
+    .carousel-markers { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px; padding: 6px 0 12px; }
+    .carousel-markers button { touch-action: manipulation; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; display: grid; place-items: center; }
+    .carousel-markers button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #94a3b8; }
+    .carousel-markers button[aria-current="true"]::before { width: 18px; height: 10px; border-radius: 5px; background: #fff; }
+    .count { color: #cbd5e1; text-align: center; font-size: 14px; margin: 0; padding-top: 8px; }
   </style>
 </head>
 <body>
   <main>
-    <h1>BNPL Abuse &amp; Fintech Regulatory Presentation</h1>
-    <p>By Charles W. Kinslow IV, J.D., C.P.A. &mdash; how automated dispute loops trap consumer refunds, and the protections Regulation Z provides.</p>
+    <h1>Out-of-Stock After Checkout &amp; the Denied Loan Re-Run</h1>
+    <p>Evidence slideshow by Charles W. Kinslow IV, J.D., C.P.A. &mdash; the Imogene + Willie order cancellation, the email thread, and the Affirm / Celtic Bank denial notice. Swipe, use the arrows, or tap a dot. Tap a slide to open it full size.</p>
 
     <div class="actions">
-      <a href="Presentation1.pdf">Download PDF</a>
-      <a class="secondary" href="Presentation1.pptx" download>Download PowerPoint (PPTX)</a>
+      <a href="FOR_YOU.pdf">Download all slides (PDF)</a>
     </div>
 
-    <object data="Presentation1.pdf" type="application/pdf" aria-label="Presentation slides">
-      <p><a href="Presentation1.pdf">Open the presentation as a PDF</a></p>
-    </object>
+    <section class="carousel" aria-roledescription="carousel" aria-label="Evidence slides">
+      <div class="carousel-controls">
+        <button type="button" data-direction="previous" aria-label="Previous slide">&#8249;</button>
+        <button type="button" data-direction="next" aria-label="Next slide">&#8250;</button>
+      </div>
+
+      <div class="carousel-track" tabindex="0" role="group" aria-label="Slides">
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 9" data-marker-name="Go to slide 1">
+          <a href="evidence-slides/slide-1.jpg"><img src="evidence-slides/slide-1.jpg" alt="Cartoon: a smirking shopkeeper in a &quot;We're here to help&quot; apron holds a sign reading &quot;20% off extra day, out of stock after you check out&quot; while a customer is tangled in a knot labeled &quot;Inventory glitch + denied loan re-run&quot;, with a denied Shop Pay screen on the counter." width="1400" height="1860"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 9" data-marker-name="Go to slide 2">
+          <a href="evidence-slides/slide-2.jpg"><img src="evidence-slides/slide-2.jpg" alt="Email thread printout, page 1 of 7: update on your i+w order, out of stock item." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 9" data-marker-name="Go to slide 3">
+          <a href="evidence-slides/slide-3.jpg"><img src="evidence-slides/slide-3.jpg" alt="Email thread printout, page 2 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="4 of 9" data-marker-name="Go to slide 4">
+          <a href="evidence-slides/slide-4.jpg"><img src="evidence-slides/slide-4.jpg" alt="Email thread printout, page 3 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="5 of 9" data-marker-name="Go to slide 5">
+          <a href="evidence-slides/slide-5.jpg"><img src="evidence-slides/slide-5.jpg" alt="Email thread printout, page 4 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="6 of 9" data-marker-name="Go to slide 6">
+          <a href="evidence-slides/slide-6.jpg"><img src="evidence-slides/slide-6.jpg" alt="Email thread printout, page 5 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="7 of 9" data-marker-name="Go to slide 7">
+          <a href="evidence-slides/slide-7.jpg"><img src="evidence-slides/slide-7.jpg" alt="Email thread printout, page 6 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="8 of 9" data-marker-name="Go to slide 8">
+          <a href="evidence-slides/slide-8.jpg"><img src="evidence-slides/slide-8.jpg" alt="Email thread printout, page 7 of 7." width="1400" height="1812" loading="lazy"></a>
+        </figure>
+        <figure class="slide" role="group" aria-roledescription="slide" aria-label="9 of 9" data-marker-name="Go to slide 9">
+          <a href="evidence-slides/slide-9.jpg"><img src="evidence-slides/slide-9.jpg" alt="Screenshot of the Shop Pay / Affirm important notification dated 12/1/26: Celtic Bank cannot approve the loan requested because of the repayment history with Affirm." width="1400" height="614" loading="lazy"></a>
+        </figure>
+      </div>
+
+      <p class="visually-hidden" role="status" aria-live="polite"></p>
+      <p class="count" aria-hidden="true"></p>
+      <nav class="carousel-markers" aria-label="Choose a slide"></nav>
+    </section>
 
     <footer><a href="./">&larr; Back to the Regulatory Archive</a></footer>
   </main>
+
+  <script type="module">
+    const carousel = document.querySelector(".carousel");
+    const track = carousel.querySelector(".carousel-track");
+    const slides = [...track.children];
+    const prev = carousel.querySelector('[data-direction="previous"]');
+    const next = carousel.querySelector('[data-direction="next"]');
+    const status = carousel.querySelector('[role="status"]');
+    const count = carousel.querySelector(".count");
+    const markersNav = carousel.querySelector(".carousel-markers");
+
+    const markers = slides.map((slide, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-label", slide.dataset.markerName);
+      b.addEventListener("click", () => goTo(i));
+      markersNav.append(b);
+      return b;
+    });
+
+    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+    let pending = null;
+    let settledIndex = -1;
+
+    function slideOffset(s) {
+      return s.offsetLeft - track.offsetLeft - (track.clientWidth - s.offsetWidth) / 2;
+    }
+
+    function currentIndex() {
+      let best = 0, bestDist = Infinity;
+      slides.forEach((s, i) => {
+        const d = Math.abs(slideOffset(s) - track.scrollLeft);
+        if (d < bestDist) { best = i; bestDist = d; }
+      });
+      return best;
+    }
+
+    function goTo(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      pending = i;
+      setActive(i);
+      track.scrollTo({ left: slideOffset(slides[i]), behavior: reduceMotion.matches ? "instant" : "smooth" });
+    }
+
+    function setActive(i) {
+      markers.forEach((m, j) => j === i ? m.setAttribute("aria-current", "true") : m.removeAttribute("aria-current"));
+      count.textContent = `${i + 1} / ${slides.length}`;
+    }
+
+    function updateButtons(i) {
+      const focused = document.activeElement;
+      prev.disabled = i === 0;
+      next.disabled = i === slides.length - 1;
+      if (focused === prev && prev.disabled) next.focus();
+      else if (focused === next && next.disabled) prev.focus();
+    }
+
+    let raf = 0;
+    track.addEventListener("scroll", () => {
+      if (pending !== null || raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; setActive(currentIndex()); });
+    });
+
+    let debounce = 0;
+    function settle() {
+      pending = null;
+      const i = currentIndex();
+      setActive(i);
+      updateButtons(i);
+      if (i !== settledIndex) status.textContent = `Slide ${i + 1} of ${slides.length}`;
+      settledIndex = i;
+    }
+    if ("onscrollend" in window) track.addEventListener("scrollend", settle);
+    else track.addEventListener("scroll", () => { clearTimeout(debounce); debounce = setTimeout(settle, 120); });
+
+    prev.addEventListener("click", () => goTo((pending ?? currentIndex()) - 1));
+    next.addEventListener("click", () => goTo((pending ?? currentIndex()) + 1));
+
+    track.addEventListener("keydown", (e) => {
+      if (e.target !== track) return;
+      if (e.key === "ArrowLeft") { e.preventDefault(); goTo((pending ?? currentIndex()) - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); goTo((pending ?? currentIndex()) + 1); }
+    });
+
+    const initial = currentIndex();
+    setActive(initial);
+    updateButtons(initial);
+    settledIndex = initial;
+  </script>
 </body>
 </html>
