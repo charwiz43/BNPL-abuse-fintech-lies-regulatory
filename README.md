@@ -2,7 +2,7 @@
 [![Official Website](https://img.shields.io/badge/Live%20Archive-kinslow--regulatory--archive.org-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://kinslow-regulatory-archive.org/)
 [![CFPB Case](https://img.shields.io/badge/CFPB%20Complaint-%23260717--35668593-10b981?style=for-the-badge)](https://kinslow-regulatory-archive.org/documents/cfpb-complaint-and-affirm-false-response.pdf)
 [![Police Report](https://img.shields.io/badge/Police%20Report-Monroe%20PD%20%2326--29572-ef4444?style=for-the-badge)](https://kinslow-regulatory-archive.org/documents/monroe-police-report-26-29572.pdf)
-[![LinkedIn Archive](https://img.shields.io/badge/LinkedIn-Investigative%20Series%20(19%20Posts%20%26%20Threads)-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](#-linkedin-investigative-exposé-series--pinned-discussions)
+[![LinkedIn Archive](https://img.shields.io/badge/LinkedIn-Investigative%20Series%20(20%20Posts%20%26%20Threads)-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](#-linkedin-investigative-exposé-series--pinned-discussions)
 [![AI Architecture](https://img.shields.io/badge/AI%20Data%20Layer-Schema.org%20%7C%20OpenAPI%20%7C%20RAG-8b5cf6?style=for-the-badge)](#-machine-readable-json-ai-architecture--rag-data-layer)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--8851--7890-a6ce39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-8851-7890)
 ---
@@ -33,6 +33,8 @@ Primary source links to the viral LinkedIn investigative series dissecting Affir
    Tracking uncredited ledger balances, third-party logistics carrier anomalies, and external Bank BillPay clearing friction.
 10. 🔗 **[Post 10: Institutional Risk Analysis for ABS Rating Agencies & Regulators](https://lnkd.in/p/gmpxxB8B)**  
     Warehouse credit facility covenants, Form ABS-EE securitization exposure, and loan repurchase triggers stemming from systemic dispute friction.
+11. 🔗 **[Post 11: Enterprise Logistics Forecasting — Nashville, TN to Monroe, LA](topics/enterprise-logistics-forecasting-nashville-monroe.html)**
+    A 460-mile UPS shipment from Nashville to Monroe, the 96-hour estimated journey, crowdsourced arrival probabilities, and the gap between basic arithmetic and enterprise probability modeling.
 ### **Pinned Editorial Rebuttals & Case Discussion Threads**
 * 💬 **[Discussion: Forced Portal Containment & Discoverability Limits](https://www.linkedin.com/feed/update/urn:li:ugcPost:7501439348970692608/?dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287501440468275359744%2Curn%3Ali%3AugcPost%3A7501439348970692608%29)** — Corporate risk containment strategies isolating dispute correspondence on internal servers.
 * 💬 **[Discussion: The $14B Late Fee Buffer Dilemma](https://www.linkedin.com/feed/update/urn:li:ugcPost:7500848475388104704?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7500848475388104704%2C7501121517489897473%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287501121517489897473%2Curn%3Ali%3AugcPost%3A7500848475388104704%29)** — How eliminating traditional late fees forces aggressive automated collections and bureau reporting.
