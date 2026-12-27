@@ -1,4 +1,4 @@
-# BypassBots.org — Crawler Directives
+# Crawler Directives - Kinslow Regulatory Archive
 # https://charwiz43.github.io/BNPL-abuse-fintech-lies-regulatory
 
 User-agent: *
